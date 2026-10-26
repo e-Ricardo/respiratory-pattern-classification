@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor / tooling
+.DS_Store
+.vscode/
+.idea/
+.claude/
+ruvector.db
+
+# Saved models (results/*.json and figures/ are committed)
+*.keras
+*.h5
+
+# Local admin files kept outside the repo (the proposal lives in docs/)
+/Final Team Contract*.docx
+/Final_Project_Proposal_Respiratory_Classification.pdf

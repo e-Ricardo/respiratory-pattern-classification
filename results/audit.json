@@ -1,0 +1,29 @@
+{
+  "classes": [
+    "biot",
+    "bradypnea",
+    "eupnea",
+    "kussmaul"
+  ],
+  "n_samples": 200,
+  "n_features": 600,
+  "class_counts": [
+    50,
+    50,
+    50,
+    50
+  ],
+  "missing_values": 0,
+  "exact_duplicate_rows": [
+    124,
+    125
+  ],
+  "conflicting_label_duplicates": [],
+  "near_duplicate_pairs": [
+    [
+      124,
+      125,
+      1.0
+    ]
+  ]
+}
